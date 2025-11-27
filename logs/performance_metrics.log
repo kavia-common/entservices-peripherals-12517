@@ -1,0 +1,604 @@
+2025-11-27 19:42:12,902 - Knowledge - INFO - Created shared MongoDB connection pool
+2025-11-27 19:42:12,905 - Knowledge - INFO - Starting Knowledge Graph processing with 20 threads
+2025-11-27 19:42:12,907 - Knowledge - INFO - Initial configuration: chunk_size=65536, max_cache_size=500
+2025-11-27 19:42:12,907 - Knowledge - INFO - Knowledge Graph concurrency configuration: workers=20, max_batch_size=25, max_concurrent_llm_calls=50
+2025-11-27 19:42:13,969 - Knowledge - INFO - 🔍 _load_persisted_knowledge called - checking for Redis optimization
+2025-11-27 19:42:13,971 - Knowledge - WARNING - ❌ load_from_redis method not found - Redis support not attached
+2025-11-27 19:42:13,972 - Knowledge - INFO - load persisted knowledge: begin
+2025-11-27 19:42:13,972 - Knowledge - INFO - Loaded 0 files from persisted knowledge
+2025-11-27 19:42:13,973 - Knowledge - INFO - load persisted knowledge: end
+2025-11-27 19:42:13,973 - Knowledge - WARNING - No persisted knowledge found. Files will be queued during start()
+2025-11-27 19:42:13,975 - Knowledge - INFO - Redis support added with prefix knowledge:b74474e:
+2025-11-27 19:42:13,996 - Knowledge - INFO - Starting knowledge initialization for ID: O7yeBC-b74474e
+2025-11-27 19:42:13,996 - Knowledge - INFO - 🔍 Checking Redis for build_id: b74474e
+2025-11-27 19:42:13,996 - Knowledge - INFO - 🔍 Full session ID: O7yeBC-b74474e
+2025-11-27 19:42:13,997 - Knowledge - INFO - 🔍 Redis prefix will be: knowledge:b74474e:
+2025-11-27 19:42:13,999 - Knowledge - INFO - 🔍 Using attached load_from_redis() method
+2025-11-27 19:42:13,999 - Knowledge - INFO - 🔍 Attempting to load knowledge from Redis...
+2025-11-27 19:42:14,000 - Knowledge - INFO - 🔍 Using derived instance_id for Redis lookup: b74474e
+2025-11-27 19:42:14,010 - Knowledge - WARNING - ❌ No Redis cache found
+2025-11-27 19:42:14,018 - Knowledge - INFO - 📁 Loading knowledge from disk...
+2025-11-27 19:42:14,028 - Knowledge - INFO - load persisted docinfo: begin
+2025-11-27 19:42:14,028 - Knowledge - INFO - load persisted docinfo: end
+2025-11-27 19:42:14,029 - Knowledge - INFO - 🔍 _load_persisted_knowledge called - checking for Redis optimization
+2025-11-27 19:42:14,029 - Knowledge - INFO - ✅ load_from_redis method found - attempting Redis load
+2025-11-27 19:42:14,029 - Knowledge - INFO - 🔍 Attempting to load knowledge from Redis...
+2025-11-27 19:42:14,030 - Knowledge - INFO - 🔍 Using derived instance_id for Redis lookup: b74474e
+2025-11-27 19:42:14,037 - Knowledge - WARNING - ❌ No Redis cache found
+2025-11-27 19:42:14,037 - Knowledge - INFO - ❌ Redis load returned False - falling back to file loading
+2025-11-27 19:42:14,037 - Knowledge - INFO - load persisted knowledge: begin
+2025-11-27 19:42:14,038 - Knowledge - INFO - Loaded 0 files from persisted knowledge
+2025-11-27 19:42:14,038 - Knowledge - INFO - load persisted knowledge: end
+2025-11-27 19:42:14,039 - Knowledge - INFO - 📁 Disk load complete in 0.02s
+2025-11-27 19:42:14,039 - Knowledge - INFO - Populating ingest queue with source files...
+2025-11-27 19:42:14,056 - Knowledge - INFO - Added 127 files from /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517 to ingest queue
+2025-11-27 19:42:14,058 - Knowledge - INFO - Worker kw1 created using shared MongoDB connection pool
+2025-11-27 19:42:14,058 - Knowledge - INFO - knowledge worker kw1 start
+2025-11-27 19:42:14,059 - Knowledge - INFO - Worker kw2 created using shared MongoDB connection pool
+2025-11-27 19:42:14,059 - Knowledge - INFO - knowledge worker kw2 start
+2025-11-27 19:42:14,060 - Knowledge - INFO - Worker kw3 created using shared MongoDB connection pool
+2025-11-27 19:42:14,061 - Knowledge - INFO - knowledge worker kw3 start
+2025-11-27 19:42:14,062 - Knowledge - INFO - [kw1] Queue=127, InProgress=0, PendingWorkers=0/2, Completed=0/127 (0.0%)
+2025-11-27 19:42:14,062 - Knowledge - INFO - [kw2] Queue=127, InProgress=0, PendingWorkers=0/2, Completed=0/127 (0.0%)
+2025-11-27 19:42:14,063 - Knowledge - INFO - Worker kw4 created using shared MongoDB connection pool
+2025-11-27 19:42:14,063 - Knowledge - INFO - Batch sizing: calculated=12, max_allowed=25, queue=127, active_workers=0/3
+2025-11-27 19:42:14,064 - Knowledge - INFO - [kw3] Queue=127, InProgress=0, PendingWorkers=0/3, Completed=0/127 (0.0%)
+2025-11-27 19:42:14,064 - Knowledge - INFO - Batch sizing: calculated=12, max_allowed=25, queue=127, active_workers=0/3
+2025-11-27 19:42:14,065 - Knowledge - INFO - knowledge worker kw4 start
+2025-11-27 19:42:14,066 - Knowledge - INFO - Worker kw1 processing /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/cov_build.sh
+2025-11-27 19:42:14,066 - Knowledge - INFO - Worker kw5 created using shared MongoDB connection pool
+2025-11-27 19:42:14,067 - Knowledge - INFO - Batch sizing: calculated=12, max_allowed=25, queue=127, active_workers=1/4
+2025-11-27 19:42:14,068 - Knowledge - INFO - Worker kw2 processing /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/helpers/UtilsController.h
+2025-11-27 19:42:14,069 - Knowledge - INFO - [kw4] Queue=103, InProgress=0, PendingWorkers=2/4, Completed=0/127 (0.0%)
+2025-11-27 19:42:14,070 - Knowledge - INFO - Worker kw3 processing /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/helpers/UtilsCStr.h
+2025-11-27 19:42:14,070 - Knowledge - INFO - knowledge worker kw5 start
+2025-11-27 19:42:14,071 - Knowledge - INFO - Worker kw6 created using shared MongoDB connection pool
+2025-11-27 19:42:14,072 - Knowledge - INFO - Batch sizing: calculated=12, max_allowed=25, queue=103, active_workers=3/5
+2025-11-27 19:42:14,074 - Knowledge - INFO - Fast-tracked /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/helpers/UtilsCStr.h (ext=.h, size=746)
+2025-11-27 19:42:14,074 - Knowledge - INFO - [kw5] Queue=91, InProgress=0, PendingWorkers=3/5, Completed=0/127 (0.0%)
+2025-11-27 19:42:14,076 - Knowledge - INFO - knowledge worker kw6 start
+2025-11-27 19:42:14,078 - Knowledge - INFO - Worker kw7 created using shared MongoDB connection pool
+2025-11-27 19:42:14,080 - Knowledge - INFO - Worker kw4 processing /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/helpers/WebSockets/CommunicationInterface/JsonRpcInterface.h
+2025-11-27 19:42:14,083 - Knowledge - INFO - Worker kw3 processing /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/helpers/UtilsBIT.h
+2025-11-27 19:42:14,084 - Knowledge - INFO - Fast-tracked /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/helpers/UtilsBIT.h (ext=.h, size=1312)
+2025-11-27 19:42:14,091 - Knowledge - INFO - Worker kw1 processing /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/helpers/UtilsLOG_MILESTONE.h
+2025-11-27 19:42:14,125 - Knowledge - INFO - knowledge worker kw7 start
+2025-11-27 19:42:14,127 - Knowledge - INFO - Worker kw8 created using shared MongoDB connection pool
+2025-11-27 19:42:14,128 - Knowledge - INFO - Worker kw2 processing /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/helpers/UtilsisValidInt.h
+2025-11-27 19:42:14,129 - Knowledge - INFO - [kw6] Queue=79, InProgress=0, PendingWorkers=4/7, Completed=0/127 (0.0%)
+2025-11-27 19:42:14,133 - Knowledge - INFO - Batch sizing: calculated=10, max_allowed=25, queue=91, active_workers=4/7
+2025-11-27 19:42:14,138 - Knowledge - INFO - Worker kw3 processing /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/helpers/UtilsThreadRAII.h
+2025-11-27 19:42:14,139 - Knowledge - INFO - Fast-tracked /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/helpers/UtilsLOG_MILESTONE.h (ext=.h, size=810)
+2025-11-27 19:42:14,140 - Knowledge - INFO - [kw7] Queue=79, InProgress=0, PendingWorkers=4/7, Completed=0/127 (0.0%)
+2025-11-27 19:42:14,149 - Knowledge - INFO - Batch sizing: calculated=10, max_allowed=25, queue=79, active_workers=4/7
+2025-11-27 19:42:14,150 - Knowledge - INFO - Worker kw4 processing /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/helpers/WebSockets/Roles/SingleClientServer.h
+2025-11-27 19:42:14,151 - Knowledge - INFO - Fast-tracked /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/helpers/UtilsisValidInt.h (ext=.h, size=1601)
+2025-11-27 19:42:14,152 - Knowledge - INFO - Worker kw2 processing /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/helpers/UtilsProcess.h
+2025-11-27 19:42:14,154 - Knowledge - INFO - Fast-tracked /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/helpers/UtilsThreadRAII.h (ext=.h, size=1417)
+2025-11-27 19:42:14,155 - Knowledge - INFO - Worker kw1 processing /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/helpers/UtilsString.h
+2025-11-27 19:42:14,156 - Knowledge - INFO - Fast-tracked /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/helpers/UtilsProcess.h (small file (2699 bytes))
+2025-11-27 19:42:14,160 - Knowledge - INFO - knowledge worker kw8 start
+2025-11-27 19:42:14,161 - Knowledge - INFO - Worker kw9 created using shared MongoDB connection pool
+2025-11-27 19:42:14,166 - Knowledge - INFO - [kw8] Queue=79, InProgress=0, PendingWorkers=4/8, Completed=0/127 (0.0%)
+2025-11-27 19:42:14,173 - Knowledge - INFO - Worker kw1 processing /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/helpers/UtilsUnused.h
+2025-11-27 19:42:14,174 - Knowledge - INFO - Batch sizing: calculated=10, max_allowed=25, queue=79, active_workers=4/8
+2025-11-27 19:42:14,175 - Knowledge - INFO - Worker kw8 processing /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/Tests/L2Tests/tests/FrontPanel_L2Test.cpp
+2025-11-27 19:42:14,178 - Knowledge - INFO - Worker kw5 processing /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/VoiceControl/Module.cpp
+2025-11-27 19:42:14,181 - Knowledge - INFO - Worker kw7 processing /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/MotionDetection/MotionDetection.cpp
+2025-11-27 19:42:14,182 - Knowledge - INFO - Fast-tracked /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/VoiceControl/Module.cpp (ext=.cpp, size=765)
+2025-11-27 19:42:14,205 - Knowledge - INFO - Batch sizing: calculated=10, max_allowed=25, queue=79, active_workers=7/8
+2025-11-27 19:42:14,208 - Knowledge - INFO - knowledge worker kw9 start
+2025-11-27 19:42:14,209 - Knowledge - INFO - Worker kw4 processing /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/helpers/WebSockets/Roles/Client.h
+2025-11-27 19:42:14,209 - Knowledge - INFO - Worker kw3 processing /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/helpers/frontpanel.cpp
+2025-11-27 19:42:14,210 - Knowledge - INFO - Worker kw2 processing /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/helpers/UtilsJsonRpc.h
+2025-11-27 19:42:14,210 - Knowledge - INFO - Fast-tracked /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/helpers/UtilsUnused.h (ext=.h, size=750)
+2025-11-27 19:42:14,210 - Knowledge - INFO - Fast-tracked /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/Tests/L2Tests/tests/FrontPanel_L2Test.cpp (ext=.cpp, size=7163)
+2025-11-27 19:42:14,225 - Knowledge - INFO - Worker kw10 created using shared MongoDB connection pool
+2025-11-27 19:42:14,226 - Knowledge - INFO - Worker kw5 processing /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/VoiceControl/CHANGELOG.md
+2025-11-27 19:42:14,231 - Knowledge - INFO - [kw9] Queue=49, InProgress=0, PendingWorkers=7/9, Completed=0/127 (0.0%)
+2025-11-27 19:42:14,238 - Knowledge - INFO - Worker kw2 processing /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/helpers/UtilsgetRFCConfig.h
+2025-11-27 19:42:14,239 - Knowledge - INFO - Fast-tracked /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/VoiceControl/CHANGELOG.md (ext=.md, size=1015)
+2025-11-27 19:42:14,266 - Knowledge - INFO - Fast-tracked /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/helpers/WebSockets/Roles/Client.h (small file (2756 bytes))
+2025-11-27 19:42:14,267 - Knowledge - INFO - Worker kw1 processing /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/helpers/UtilsFile.h
+2025-11-27 19:42:14,268 - Knowledge - INFO - Worker kw8 processing /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/Tests/L2Tests/CMakeLists.txt
+2025-11-27 19:42:14,287 - Knowledge - INFO - Worker kw7 processing /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/MotionDetection/CMakeLists.txt
+2025-11-27 19:42:14,301 - Knowledge - INFO - Worker kw3 processing /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/helpers/UtilsLogging.h
+2025-11-27 19:42:14,302 - Knowledge - INFO - knowledge worker kw10 start
+2025-11-27 19:42:14,311 - Knowledge - INFO - Worker kw6 processing /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/LEDControl/Module.h
+2025-11-27 19:42:14,317 - Knowledge - INFO - Batch sizing: calculated=10, max_allowed=25, queue=49, active_workers=8/9
+2025-11-27 19:42:14,317 - Knowledge - INFO - Worker kw11 created using shared MongoDB connection pool
+2025-11-27 19:42:14,333 - Knowledge - INFO - Fast-tracked /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/helpers/UtilsgetRFCConfig.h (ext=.h, size=1043)
+2025-11-27 19:42:14,334 - Knowledge - INFO - Worker kw5 processing /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/VoiceControl/README.md
+2025-11-27 19:42:14,335 - Knowledge - INFO - Worker kw4 processing /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/helpers/WebSockets/JsonRpc/Notification.h
+2025-11-27 19:42:14,335 - Knowledge - INFO - Fast-tracked /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/Tests/L2Tests/CMakeLists.txt (ext=.txt, size=2714)
+2025-11-27 19:42:14,341 - Knowledge - INFO - Fast-tracked /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/helpers/WebSockets/JsonRpc/Notification.h (ext=.h, size=1157)
+2025-11-27 19:42:14,342 - Knowledge - INFO - Fast-tracked /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/MotionDetection/CMakeLists.txt (ext=.txt, size=1691)
+2025-11-27 19:42:14,342 - Knowledge - INFO - Worker kw7 processing /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/MotionDetection/Module.h
+2025-11-27 19:42:14,342 - Knowledge - INFO - Fast-tracked /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/MotionDetection/Module.h (ext=.h, size=1012)
+2025-11-27 19:42:14,343 - Knowledge - INFO - Worker kw7 processing /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/MotionDetection/MotionDetection.h
+2025-11-27 19:42:14,343 - Knowledge - INFO - Worker kw9 processing /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/cmake/FindRDKStorageManager.cmake
+2025-11-27 19:42:14,344 - Knowledge - INFO - Fast-tracked /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/LEDControl/Module.h (ext=.h, size=874)
+2025-11-27 19:42:14,345 - Knowledge - INFO - Worker kw6 processing /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/LEDControl/LEDControlImplementation.cpp
+2025-11-27 19:42:14,345 - Knowledge - INFO - Fast-tracked /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/VoiceControl/README.md (ext=.md, size=490)
+2025-11-27 19:42:14,345 - Knowledge - INFO - Worker kw5 processing /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/VoiceControl/VoiceControl.cpp
+2025-11-27 19:42:14,357 - Knowledge - INFO - Worker kw2 processing /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/helpers/UtilsInputValidator.h
+2025-11-27 19:42:14,367 - Knowledge - INFO - Fast-tracked /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/helpers/UtilsLogging.h (ext=.h, size=1834)
+2025-11-27 19:42:14,369 - Knowledge - INFO - knowledge worker kw11 start
+2025-11-27 19:42:14,378 - Knowledge - INFO - Worker kw5 processing /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/VoiceControl/CMakeLists.txt
+2025-11-27 19:42:14,379 - Knowledge - INFO - Worker kw12 created using shared MongoDB connection pool
+2025-11-27 19:42:14,392 - Knowledge - INFO - [kw10] Queue=29, InProgress=0, PendingWorkers=9/11, Completed=0/127 (0.0%)
+2025-11-27 19:42:14,392 - Knowledge - INFO - Batch sizing: calculated=10, max_allowed=25, queue=29, active_workers=9/11
+2025-11-27 19:42:14,393 - Knowledge - INFO - Worker kw10 processing /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/cmake/FindNopoll.cmake
+2025-11-27 19:42:14,394 - Knowledge - INFO - Fast-tracked /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/helpers/UtilsFile.h (small file (2625 bytes))
+2025-11-27 19:42:14,394 - Knowledge - INFO - Worker kw1 processing /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/helpers/UtilsSynchroIarm.hpp
+2025-11-27 19:42:14,396 - Knowledge - INFO - Worker kw3 processing /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/helpers/WebSockets/PingPong/PingPongEnabled.h
+2025-11-27 19:42:14,403 - Knowledge - INFO - Fast-tracked /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/cmake/FindRDKStorageManager.cmake (ext=.cmake, size=983)
+2025-11-27 19:42:14,411 - Knowledge - INFO - Worker kw7 processing /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/README.md
+2025-11-27 19:42:14,416 - Knowledge - INFO - Fast-tracked /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/VoiceControl/CMakeLists.txt (ext=.txt, size=1791)
+2025-11-27 19:42:14,430 - Knowledge - INFO - Worker kw5 processing /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/VoiceControl/Module.h
+2025-11-27 19:42:14,431 - Knowledge - INFO - Fast-tracked /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/VoiceControl/Module.h (ext=.h, size=869)
+2025-11-27 19:42:14,433 - Knowledge - INFO - Worker kw5 processing /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/CHANGELOG.md
+2025-11-27 19:42:14,436 - Knowledge - INFO - Fast-tracked /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/cmake/FindNopoll.cmake (ext=.cmake, size=1155)
+2025-11-27 19:42:14,476 - Knowledge - INFO - Worker kw3 processing /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/helpers/WebSockets/PingPong/PingPongDisabled.h
+2025-11-27 19:42:14,481 - Knowledge - INFO - [kw11] Queue=19, InProgress=0, PendingWorkers=10/11, Completed=0/127 (0.0%)
+2025-11-27 19:42:14,503 - Knowledge - INFO - Worker kw2 processing /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/helpers/PowerManagerInterface.h
+2025-11-27 19:42:14,504 - Knowledge - INFO - Worker kw9 processing /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/cmake/FindIARMBus.cmake
+2025-11-27 19:42:14,517 - Knowledge - INFO - Fast-tracked /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/README.md (ext=.md, size=70)
+2025-11-27 19:42:14,518 - Knowledge - INFO - Worker kw1 processing /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/helpers/UtilsfileExists.h
+2025-11-27 19:42:14,534 - Knowledge - INFO - Worker kw6 processing /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/LEDControl/LEDControlImplementation.h
+2025-11-27 19:42:14,541 - Knowledge - INFO - knowledge worker kw12 start
+2025-11-27 19:42:14,542 - Knowledge - INFO - Worker kw13 created using shared MongoDB connection pool
+2025-11-27 19:42:14,545 - Knowledge - INFO - Worker kw8 processing /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/Tests/README.md
+2025-11-27 19:42:14,545 - Knowledge - INFO - Worker kw4 processing /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/helpers/WebSockets/JsonRpc/Notification.cpp
+2025-11-27 19:42:14,546 - Knowledge - INFO - Fast-tracked /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/helpers/WebSockets/JsonRpc/Notification.cpp (ext=.cpp, size=1518)
+2025-11-27 19:42:14,546 - Knowledge - INFO - Worker kw4 processing /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/helpers/WebSockets/JsonRpc/Response.h
+2025-11-27 19:42:14,547 - Knowledge - INFO - Batch sizing: calculated=10, max_allowed=25, queue=19, active_workers=10/12
+2025-11-27 19:42:14,554 - Knowledge - INFO - Fast-tracked /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/cmake/FindIARMBus.cmake (ext=.cmake, size=1734)
+2025-11-27 19:42:14,556 - Knowledge - INFO - Worker kw9 processing /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/cmake/FindCEC.cmake
+2025-11-27 19:42:14,557 - Knowledge - INFO - Fast-tracked /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/helpers/PowerManagerInterface.h (ext=.h, size=1006)
+2025-11-27 19:42:14,557 - Knowledge - INFO - Fast-tracked /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/helpers/WebSockets/PingPong/PingPongDisabled.h (ext=.h, size=1228)
+2025-11-27 19:42:14,558 - Knowledge - INFO - Fast-tracked /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/helpers/UtilsfileExists.h (ext=.h, size=880)
+2025-11-27 19:42:14,559 - Knowledge - INFO - Worker kw1 processing /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/helpers/frontpanel.h
+2025-11-27 19:42:14,560 - Knowledge - INFO - Fast-tracked /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/Tests/README.md (ext=.md, size=4041)
+2025-11-27 19:42:14,560 - Knowledge - INFO - Worker kw8 processing /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/Tests/clang.cmake
+2025-11-27 19:42:14,561 - Knowledge - INFO - Fast-tracked /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/CHANGELOG.md (ext=.md, size=15035)
+2025-11-27 19:42:14,568 - Knowledge - INFO - Worker kw10 processing /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/cmake/FindGStreamer.cmake
+2025-11-27 19:42:14,569 - Knowledge - INFO - knowledge worker kw13 start
+2025-11-27 19:42:14,569 - Knowledge - INFO - Worker kw14 created using shared MongoDB connection pool
+2025-11-27 19:42:14,576 - Knowledge - INFO - Worker kw11 processing /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/RemoteControl/RemoteControl.cpp
+2025-11-27 19:42:14,580 - Knowledge - INFO - Fast-tracked /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/cmake/FindGStreamer.cmake (small file (2703 bytes))
+2025-11-27 19:42:14,582 - Knowledge - INFO - Worker kw7 processing /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/LEDControl/Module.cpp
+2025-11-27 19:42:14,583 - Knowledge - INFO - Fast-tracked /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/cmake/FindCEC.cmake (ext=.cmake, size=1947)
+2025-11-27 19:42:14,584 - Knowledge - INFO - Worker kw2 processing /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/helpers/UtilsTelemetry.h
+2025-11-27 19:42:14,585 - Knowledge - INFO - Worker kw3 processing /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/helpers/WebSockets/WSEndpoint.h
+2025-11-27 19:42:14,602 - Knowledge - INFO - Fast-tracked /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/Tests/clang.cmake (ext=.cmake, size=1339)
+2025-11-27 19:42:14,602 - Knowledge - INFO - Worker kw8 processing /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/Tests/gcc-with-coverage.cmake
+2025-11-27 19:42:14,603 - Knowledge - INFO - Worker kw5 processing /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/MotionDetection/Module.cpp
+2025-11-27 19:42:14,604 - Knowledge - INFO - knowledge worker kw14 start
+2025-11-27 19:42:14,612 - Knowledge - INFO - Fast-tracked /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/Tests/gcc-with-coverage.cmake (ext=.cmake, size=756)
+2025-11-27 19:42:14,615 - Knowledge - INFO - Worker kw15 created using shared MongoDB connection pool
+2025-11-27 19:42:14,624 - Knowledge - INFO - Fast-tracked /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/LEDControl/LEDControlImplementation.h (small file (2498 bytes))
+2025-11-27 19:42:14,625 - Knowledge - INFO - Worker kw10 processing /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/cmake/FindAamp.cmake
+2025-11-27 19:42:14,626 - Knowledge - INFO - Worker kw9 processing /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/cmake/FindGLIB.cmake
+2025-11-27 19:42:14,627 - Knowledge - INFO - [kw12] Queue=9, InProgress=0, PendingWorkers=11/14, Completed=0/127 (0.0%)
+2025-11-27 19:42:14,633 - Knowledge - INFO - Fast-tracked /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/helpers/UtilsTelemetry.h (ext=.h, size=1892)
+2025-11-27 19:42:14,634 - Knowledge - INFO - Fast-tracked /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/cmake/FindAamp.cmake (small file (2167 bytes))
+2025-11-27 19:42:14,656 - Knowledge - INFO - Fast-tracked /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/helpers/WebSockets/JsonRpc/Response.h (ext=.h, size=1276)
+2025-11-27 19:42:14,659 - Knowledge - INFO - [kw13] Queue=9, InProgress=0, PendingWorkers=11/14, Completed=0/127 (0.0%)
+2025-11-27 19:42:14,660 - Knowledge - INFO - Fast-tracked /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/helpers/WebSockets/WSEndpoint.h (small file (2873 bytes))
+2025-11-27 19:42:14,669 - Knowledge - INFO - Worker kw1 processing /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/helpers/UtilsIarm.h
+2025-11-27 19:42:14,669 - Knowledge - INFO - Fast-tracked /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/MotionDetection/Module.cpp (ext=.cpp, size=765)
+2025-11-27 19:42:14,696 - Knowledge - INFO - Worker kw11 processing /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/RemoteControl/Module.cpp
+2025-11-27 19:42:14,700 - Knowledge - INFO - [kw14] Queue=9, InProgress=0, PendingWorkers=11/14, Completed=0/127 (0.0%)
+2025-11-27 19:42:14,702 - Knowledge - INFO - Worker kw8 processing /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/Tests/L1Tests/tests/test_FrontPanel.cpp
+2025-11-27 19:42:14,703 - Knowledge - INFO - knowledge worker kw15 start
+2025-11-27 19:42:14,707 - Knowledge - INFO - Worker kw6 processing /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/CMakeLists.txt
+2025-11-27 19:42:14,708 - Knowledge - INFO - Worker kw16 created using shared MongoDB connection pool
+2025-11-27 19:42:14,710 - Knowledge - INFO - Fast-tracked /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/LEDControl/Module.cpp (ext=.cpp, size=765)
+2025-11-27 19:42:14,711 - Knowledge - INFO - Batch sizing: calculated=9, max_allowed=25, queue=9, active_workers=11/15
+2025-11-27 19:42:14,712 - Knowledge - INFO - Worker kw2 processing /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/helpers/PluginInterfaceBuilder.h
+2025-11-27 19:42:14,713 - Knowledge - INFO - Worker kw10 processing /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/cmake/FindGStreamerVideo.cmake
+2025-11-27 19:42:14,713 - Knowledge - INFO - Worker kw4 processing /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/helpers/WebSockets/JsonRpc/Request.cpp
+2025-11-27 19:42:14,714 - Knowledge - INFO - Fast-tracked /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/helpers/WebSockets/JsonRpc/Request.cpp (ext=.cpp, size=1781)
+2025-11-27 19:42:14,723 - Knowledge - INFO - Batch sizing: calculated=9, max_allowed=25, queue=9, active_workers=11/15
+2025-11-27 19:42:14,723 - Knowledge - INFO - Worker kw9 processing /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/cmake/FindNEXUS.cmake
+2025-11-27 19:42:14,739 - Knowledge - INFO - Worker kw5 processing /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/MotionDetection/CHANGELOG.md
+2025-11-27 19:42:14,743 - Knowledge - INFO - Fast-tracked /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/helpers/UtilsIarm.h (small file (2992 bytes))
+2025-11-27 19:42:14,743 - Knowledge - INFO - Fast-tracked /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/RemoteControl/Module.cpp (ext=.cpp, size=765)
+2025-11-27 19:42:14,744 - Knowledge - INFO - Batch sizing: calculated=9, max_allowed=25, queue=9, active_workers=11/15
+2025-11-27 19:42:14,747 - Knowledge - INFO - [kw15] Queue=9, InProgress=0, PendingWorkers=11/15, Completed=0/127 (0.0%)
+2025-11-27 19:42:14,747 - Knowledge - INFO - Fast-tracked /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/Tests/L1Tests/tests/test_FrontPanel.cpp (ext=.cpp, size=32475)
+2025-11-27 19:42:14,749 - Knowledge - INFO - Fast-tracked /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/CMakeLists.txt (ext=.txt, size=2395)
+2025-11-27 19:42:14,749 - Knowledge - INFO - Worker kw7 processing /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/LEDControl/LEDControl.h
+2025-11-27 19:42:14,750 - Knowledge - INFO - Worker kw12 processing /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/FrontPanel/FrontPanelImplementation.h
+2025-11-27 19:42:14,750 - Knowledge - INFO - knowledge worker kw16 start
+2025-11-27 19:42:14,751 - Knowledge - INFO - Worker kw17 created using shared MongoDB connection pool
+2025-11-27 19:42:14,753 - Knowledge - INFO - Worker kw3 processing /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/helpers/WebSockets/WSEndpoint.cpp
+2025-11-27 19:42:14,754 - Knowledge - INFO - Worker kw4 processing /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/helpers/WebSockets/JsonRpc/Request.h
+2025-11-27 19:42:14,754 - Knowledge - INFO - Fast-tracked /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/cmake/FindGStreamerVideo.cmake (small file (2892 bytes))
+2025-11-27 19:42:14,779 - Knowledge - INFO - Worker kw2 processing /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/helpers/UtilsgetFileContent.h
+2025-11-27 19:42:14,806 - Knowledge - INFO - Fast-tracked /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/cmake/FindNEXUS.cmake (small file (2835 bytes))
+2025-11-27 19:42:14,825 - Knowledge - INFO - Worker kw1 processing /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/helpers/UtilsSynchro.hpp
+2025-11-27 19:42:14,825 - Knowledge - INFO - Fast-tracked /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/MotionDetection/CHANGELOG.md (ext=.md, size=1015)
+2025-11-27 19:42:14,875 - Knowledge - INFO - Worker kw11 processing /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/RemoteControl/CHANGELOG.md
+2025-11-27 19:42:14,876 - Knowledge - INFO - Fast-tracked /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/RemoteControl/CHANGELOG.md (ext=.md, size=1011)
+2025-11-27 19:42:14,886 - Knowledge - INFO - Worker kw11 processing /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/RemoteControl/README.md
+2025-11-27 19:42:14,892 - Knowledge - INFO - Worker kw8 processing /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/Tests/L1Tests/tests/test_UtilsFile.cpp
+2025-11-27 19:42:14,910 - Knowledge - INFO - Worker kw6 processing /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/cmake/FindAC.cmake
+2025-11-27 19:42:14,957 - Knowledge - INFO - knowledge worker kw17 start
+2025-11-27 19:42:14,977 - Knowledge - INFO - Worker kw18 created using shared MongoDB connection pool
+2025-11-27 19:42:14,977 - Knowledge - INFO - Fast-tracked /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/LEDControl/LEDControl.h (small file (2229 bytes))
+2025-11-27 19:42:14,995 - Knowledge - INFO - Fast-tracked /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/helpers/WebSockets/JsonRpc/Request.h (ext=.h, size=1283)
+2025-11-27 19:42:14,999 - Knowledge - INFO - Worker kw10 processing /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/cmake/FindUdev.cmake
+2025-11-27 19:42:15,004 - Knowledge - INFO - Worker kw12 processing /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/FrontPanel/Module.cpp
+2025-11-27 19:42:15,034 - Knowledge - INFO - Worker kw3 processing /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/helpers/WebSockets/ConnectionInitializationResult.h
+2025-11-27 19:42:15,035 - Knowledge - INFO - Worker kw9 processing /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/cmake/FindLMPLAYER.cmake
+2025-11-27 19:42:15,044 - Knowledge - INFO - Worker kw2 processing /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/helpers/UtilssyncPersistFile.h
+2025-11-27 19:42:15,056 - Knowledge - INFO - Worker kw5 processing /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/MotionDetection/README.md
+2025-11-27 19:42:15,072 - Knowledge - INFO - Worker kw1 processing /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/helpers/tptimer.h
+2025-11-27 19:42:15,074 - Knowledge - INFO - Batch sizing: calculated=9, max_allowed=25, queue=9, active_workers=12/17
+2025-11-27 19:42:15,089 - Knowledge - INFO - Fast-tracked /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/RemoteControl/README.md (ext=.md, size=508)
+2025-11-27 19:42:15,098 - Knowledge - INFO - Fast-tracked /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/Tests/L1Tests/tests/test_UtilsFile.cpp (ext=.cpp, size=1934)
+2025-11-27 19:42:15,099 - Knowledge - INFO - Fast-tracked /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/cmake/FindAC.cmake (ext=.cmake, size=1567)
+2025-11-27 19:42:15,101 - Knowledge - INFO - knowledge worker kw18 start
+2025-11-27 19:42:15,111 - Knowledge - INFO - Worker kw7 processing /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/LEDControl/CHANGELOG.md
+2025-11-27 19:42:15,115 - Knowledge - INFO - Worker kw19 created using shared MongoDB connection pool
+2025-11-27 19:42:15,115 - Knowledge - INFO - Worker kw4 processing /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/helpers/WebSockets/JsonRpc/Response.cpp
+2025-11-27 19:42:15,119 - Knowledge - INFO - Fast-tracked /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/cmake/FindUdev.cmake (ext=.cmake, size=769)
+2025-11-27 19:42:15,120 - Knowledge - INFO - Fast-tracked /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/FrontPanel/Module.cpp (ext=.cpp, size=765)
+2025-11-27 19:42:15,120 - Knowledge - INFO - Fast-tracked /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/helpers/WebSockets/ConnectionInitializationResult.h (ext=.h, size=1319)
+2025-11-27 19:42:15,121 - Knowledge - INFO - Fast-tracked /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/cmake/FindLMPLAYER.cmake (ext=.cmake, size=1899)
+2025-11-27 19:42:15,122 - Knowledge - INFO - Fast-tracked /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/MotionDetection/README.md (ext=.md, size=2611)
+2025-11-27 19:42:15,123 - Knowledge - INFO - Fast-tracked /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/helpers/UtilssyncPersistFile.h (ext=.h, size=1541)
+2025-11-27 19:42:15,124 - Knowledge - INFO - Worker kw11 processing /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/RemoteControl/test/remoteControlTestClient.cpp
+2025-11-27 19:42:15,126 - Knowledge - INFO - Worker kw8 processing /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/Tests/L1Tests/tests/test_MotionDetection.cpp
+2025-11-27 19:42:15,127 - Knowledge - INFO - Worker kw6 processing /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/cmake/FindBCM_HOST.cmake
+2025-11-27 19:42:15,131 - Knowledge - INFO - Fast-tracked /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/LEDControl/CHANGELOG.md (ext=.md, size=1063)
+2025-11-27 19:42:15,133 - Knowledge - INFO - knowledge worker kw19 start
+2025-11-27 19:42:15,133 - Knowledge - INFO - Worker kw20 created using shared MongoDB connection pool
+2025-11-27 19:42:15,134 - Knowledge - INFO - Worker kw10 processing /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/cmake/FindSqliteSee.cmake
+2025-11-27 19:42:15,138 - Knowledge - INFO - Fast-tracked /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/helpers/WebSockets/JsonRpc/Response.cpp (small file (2421 bytes))
+2025-11-27 19:42:15,140 - Knowledge - INFO - Worker kw12 processing /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/FrontPanel/CHANGELOG.md
+2025-11-27 19:42:15,144 - Knowledge - INFO - Worker kw3 processing /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/helpers/WebSockets/CommunicationInterface/CommandInterface.h
+2025-11-27 19:42:15,144 - Knowledge - INFO - Worker kw9 processing /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/cmake/FindCTRLM.cmake
+2025-11-27 19:42:15,146 - Knowledge - INFO - Worker kw2 processing /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/helpers/UtilsSearchRDKProfile.h
+2025-11-27 19:42:15,151 - Knowledge - INFO - Fast-tracked /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/Tests/L1Tests/tests/test_MotionDetection.cpp (ext=.cpp, size=13994)
+2025-11-27 19:42:15,158 - Knowledge - INFO - Fast-tracked /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/helpers/UtilsSearchRDKProfile.h (small file (2043 bytes))
+2025-11-27 19:42:15,159 - Knowledge - INFO - Worker kw7 processing /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/LEDControl/LEDControl.cpp
+2025-11-27 19:42:15,170 - Knowledge - INFO - knowledge worker kw20 start
+2025-11-27 19:42:15,171 - Knowledge - INFO - Fast-tracked /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/cmake/FindBCM_HOST.cmake (small file (2134 bytes))
+2025-11-27 19:42:15,171 - Knowledge - INFO - Worker kw1 processing /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/helpers/cSettings.h
+2025-11-27 19:42:15,184 - Knowledge - INFO - Fast-tracked /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/cmake/FindSqliteSee.cmake (ext=.cmake, size=774)
+2025-11-27 19:42:15,184 - Knowledge - INFO - Worker kw4 processing /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/helpers/WebSockets/Encryption/TlsEnabled.h
+2025-11-27 19:42:15,191 - Knowledge - INFO - Fast-tracked /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/cmake/FindCTRLM.cmake (ext=.cmake, size=1245)
+2025-11-27 19:42:15,192 - Knowledge - INFO - Fast-tracked /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/RemoteControl/test/remoteControlTestClient.cpp (ext=.cpp, size=34921)
+2025-11-27 19:42:15,193 - Knowledge - INFO - Fast-tracked /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/helpers/WebSockets/CommunicationInterface/CommandInterface.h (small file (2143 bytes))
+2025-11-27 19:42:15,194 - Knowledge - INFO - Worker kw8 processing /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/Tests/L1Tests/CMakeLists.txt
+2025-11-27 19:42:15,206 - Knowledge - INFO - Worker kw4 processing /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/helpers/WebSockets/Encryption/NoEncryption.h
+2025-11-27 19:42:15,218 - Knowledge - INFO - Worker kw6 processing /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/cmake/FindSqlite.cmake
+2025-11-27 19:42:15,220 - Knowledge - INFO - Fast-tracked /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/cmake/FindSqlite.cmake (ext=.cmake, size=771)
+2025-11-27 19:42:15,221 - Knowledge - INFO - Worker kw10 processing /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/cmake/FindTTS.cmake
+2025-11-27 19:42:15,230 - Knowledge - INFO - Worker kw7 processing /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/LEDControl/CMakeLists.txt
+2025-11-27 19:42:15,245 - Knowledge - INFO - Fast-tracked /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/FrontPanel/CHANGELOG.md (ext=.md, size=1015)
+2025-11-27 19:42:15,246 - Knowledge - INFO - Worker kw9 processing /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/cmake/FindDS.cmake
+2025-11-27 19:42:15,247 - Knowledge - INFO - Worker kw11 processing /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/RemoteControl/test/CMakeLists.txt
+2025-11-27 19:42:15,252 - Knowledge - INFO - Worker kw3 processing /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/helpers/WebSockets/CommunicationInterface/BinaryInterface.h
+2025-11-27 19:42:15,253 - Knowledge - INFO - Fast-tracked /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/Tests/L1Tests/CMakeLists.txt (ext=.txt, size=5328)
+2025-11-27 19:42:15,256 - Knowledge - INFO - Fast-tracked /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/helpers/WebSockets/Encryption/NoEncryption.h (ext=.h, size=1649)
+2025-11-27 19:42:15,262 - Knowledge - INFO - Worker kw6 processing /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/cmake/FindCurl.cmake
+2025-11-27 19:42:15,265 - Knowledge - INFO - Fast-tracked /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/cmake/FindTTS.cmake (ext=.cmake, size=1379)
+2025-11-27 19:42:15,269 - Knowledge - INFO - Fast-tracked /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/LEDControl/CMakeLists.txt (ext=.txt, size=3407)
+2025-11-27 19:42:15,271 - Knowledge - INFO - Worker kw12 processing /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/FrontPanel/FrontPanelImplementation.cpp
+2025-11-27 19:42:15,280 - Knowledge - INFO - Fast-tracked /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/cmake/FindDS.cmake (ext=.cmake, size=1842)
+2025-11-27 19:42:15,287 - Knowledge - INFO - Worker kw9 processing /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/cmake/FindDL.cmake
+2025-11-27 19:42:15,302 - Knowledge - INFO - Fast-tracked /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/helpers/WebSockets/CommunicationInterface/BinaryInterface.h (ext=.h, size=1699)
+2025-11-27 19:42:15,305 - Knowledge - INFO - Worker kw8 processing /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/VoiceControl/VoiceControl.h
+2025-11-27 19:42:15,308 - Knowledge - INFO - Worker kw4 processing /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/Tests/L2Tests/tests/LedControl_L2Test.cpp
+2025-11-27 19:42:15,312 - Knowledge - INFO - Worker kw10 processing /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/cmake/FindLibSoup.cmake
+2025-11-27 19:42:15,313 - Knowledge - INFO - Fast-tracked /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/cmake/FindCurl.cmake (ext=.cmake, size=1002)
+2025-11-27 19:42:15,316 - Knowledge - INFO - Fast-tracked /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/RemoteControl/test/CMakeLists.txt (ext=.txt, size=1493)
+2025-11-27 19:42:15,331 - Knowledge - INFO - Fast-tracked /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/cmake/FindDL.cmake (ext=.cmake, size=796)
+2025-11-27 19:42:15,345 - Knowledge - INFO - Worker kw12 processing /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/FrontPanel/CMakeLists.txt
+2025-11-27 19:42:15,375 - Knowledge - INFO - Fast-tracked /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/FrontPanel/CMakeLists.txt (ext=.txt, size=3617)
+2025-11-27 19:42:15,389 - Knowledge - INFO - Fast-tracked /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/cmake/FindLibSoup.cmake (ext=.cmake, size=1398)
+2025-11-27 19:42:15,391 - Knowledge - INFO - Worker kw6 processing /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/cmake/FindPlabels.cmake
+2025-11-27 19:42:15,395 - Knowledge - INFO - Fast-tracked /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/cmake/FindPlabels.cmake (ext=.cmake, size=1051)
+2025-11-27 19:42:15,396 - Knowledge - INFO - Worker kw9 processing /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/cmake/Findjsoncpp.cmake
+2025-11-27 19:42:15,398 - Knowledge - INFO - Fast-tracked /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/Tests/L2Tests/tests/LedControl_L2Test.cpp (ext=.cpp, size=38724)
+2025-11-27 19:42:15,410 - Knowledge - INFO - Worker kw12 processing /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/FrontPanel/FrontPanel.h
+2025-11-27 19:42:15,416 - Knowledge - INFO - Worker kw11 processing /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/RemoteControl/test/Module.h
+2025-11-27 19:42:15,417 - Knowledge - INFO - Fast-tracked /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/FrontPanel/FrontPanel.h (small file (2585 bytes))
+2025-11-27 19:42:15,418 - Knowledge - INFO - Worker kw6 processing /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/cmake/FindNXCLIENT.cmake
+2025-11-27 19:42:15,421 - Knowledge - INFO - Fast-tracked /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/cmake/FindNXCLIENT.cmake (ext=.cmake, size=1813)
+2025-11-27 19:42:15,423 - Knowledge - INFO - Worker kw10 processing /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/build_dependencies.sh
+2025-11-27 19:42:15,423 - Knowledge - INFO - Fast-tracked /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/cmake/Findjsoncpp.cmake (ext=.cmake, size=1853)
+2025-11-27 19:42:15,426 - Knowledge - INFO - Fast-tracked /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/RemoteControl/test/Module.h (ext=.h, size=845)
+2025-11-27 19:42:15,427 - Knowledge - INFO - Worker kw12 processing /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/FrontPanel/FrontPanel.cpp
+2025-11-27 19:42:15,444 - Knowledge - INFO - Worker kw11 processing /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/RemoteControl/CMakeLists.txt
+2025-11-27 19:42:15,453 - Knowledge - INFO - Worker kw10 processing /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/services.cmake
+2025-11-27 19:42:15,466 - Knowledge - INFO - Fast-tracked /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/RemoteControl/CMakeLists.txt (ext=.txt, size=1710)
+2025-11-27 19:42:15,476 - Knowledge - INFO - Worker kw12 processing /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/FrontPanel/Module.h
+2025-11-27 19:42:15,496 - Knowledge - INFO - Worker kw11 processing /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/RemoteControl/RemoteControl.h
+2025-11-27 19:42:15,510 - Knowledge - INFO - Fast-tracked /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/FrontPanel/Module.h (ext=.h, size=874)
+2025-11-27 19:42:15,513 - Knowledge - INFO - Worker kw12 processing /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/CONTRIBUTING.md
+2025-11-27 19:42:15,515 - Knowledge - INFO - Fast-tracked /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/CONTRIBUTING.md (ext=.md, size=267)
+2025-11-27 19:42:15,541 - Knowledge - INFO - Worker kw11 processing /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/RemoteControl/Module.h
+2025-11-27 19:42:15,543 - Knowledge - INFO - Fast-tracked /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/RemoteControl/Module.h (ext=.h, size=870)
+2025-11-27 19:42:18,330 - Knowledge - INFO - [LLM_CALL] Completed: FindGLIB.cmake:chunk1, Duration: 3617ms, PromptTokens: 3710, CompletionTokens: 59, Cost: $0.00039
+2025-11-27 19:42:18,336 - Knowledge - INFO - done ingest for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/cmake/FindGLIB.cmake
+2025-11-27 19:42:18,541 - Knowledge - INFO - Processing batch of 10 files
+2025-11-27 19:42:18,541 - Knowledge - INFO - process ingested knowledge for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/cmake/FindRDKStorageManager.cmake
+2025-11-27 19:42:18,557 - Knowledge - INFO - process ingested knowledge for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/cmake/FindIARMBus.cmake
+2025-11-27 19:42:18,639 - Knowledge - INFO - process ingested knowledge for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/cmake/FindCEC.cmake
+2025-11-27 19:42:18,648 - Knowledge - INFO - process ingested knowledge for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/cmake/FindGLIB.cmake
+2025-11-27 19:42:18,706 - Knowledge - INFO - process ingested knowledge for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/cmake/FindNEXUS.cmake
+2025-11-27 19:42:18,742 - Knowledge - INFO - process ingested knowledge for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/cmake/FindLMPLAYER.cmake
+2025-11-27 19:42:18,751 - Knowledge - INFO - process ingested knowledge for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/cmake/FindCTRLM.cmake
+2025-11-27 19:42:18,804 - Knowledge - INFO - process ingested knowledge for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/cmake/FindDS.cmake
+2025-11-27 19:42:18,872 - Knowledge - INFO - process ingested knowledge for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/cmake/FindDL.cmake
+2025-11-27 19:42:18,912 - Knowledge - INFO - process ingested knowledge for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/cmake/Findjsoncpp.cmake
+2025-11-27 19:42:20,815 - Knowledge - INFO - [WEBSOCKET] Sent: Type=progress_update, Size: 290, Duration: 0ms
+2025-11-27 19:42:20,828 - Knowledge - INFO - [WEBSOCKET] Sent: Type=unknown, Size: ?, Duration: 13ms
+2025-11-27 19:42:20,839 - Knowledge - INFO - Progress: 7.9% | Files: 10/127 | Rate: 1.23 files/sec | Queue: 0
+2025-11-27 19:42:32,979 - Knowledge - INFO - [LLM_CALL] Completed: services.cmake:chunk1, Duration: 17487ms, PromptTokens: 3228, CompletionTokens: 301, Cost: $0.00044
+2025-11-27 19:42:32,988 - Knowledge - INFO - done ingest for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/services.cmake
+2025-11-27 19:42:36,280 - Knowledge - INFO - [LLM_CALL] Completed: build_dependencies.sh:chunk1, Duration: 20835ms, PromptTokens: 3932, CompletionTokens: 59, Cost: $0.00042
+2025-11-27 19:42:36,281 - Knowledge - INFO - done ingest for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/build_dependencies.sh
+2025-11-27 19:42:36,839 - Knowledge - INFO - Processing batch of 10 files
+2025-11-27 19:42:36,840 - Knowledge - INFO - process ingested knowledge for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/cmake/FindNopoll.cmake
+2025-11-27 19:42:36,894 - Knowledge - INFO - process ingested knowledge for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/cmake/FindGStreamer.cmake
+2025-11-27 19:42:36,939 - Knowledge - INFO - process ingested knowledge for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/cmake/FindAamp.cmake
+2025-11-27 19:42:36,955 - Knowledge - INFO - process ingested knowledge for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/cmake/FindGStreamerVideo.cmake
+2025-11-27 19:42:37,020 - Knowledge - INFO - process ingested knowledge for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/cmake/FindUdev.cmake
+2025-11-27 19:42:37,084 - Knowledge - INFO - process ingested knowledge for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/cmake/FindSqliteSee.cmake
+2025-11-27 19:42:37,134 - Knowledge - INFO - process ingested knowledge for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/cmake/FindTTS.cmake
+2025-11-27 19:42:37,182 - Knowledge - INFO - process ingested knowledge for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/cmake/FindLibSoup.cmake
+2025-11-27 19:42:37,216 - Knowledge - INFO - process ingested knowledge for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/build_dependencies.sh
+2025-11-27 19:42:37,319 - Knowledge - INFO - process ingested knowledge for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/services.cmake
+2025-11-27 19:42:37,565 - Knowledge - INFO - [LLM_CALL] Completed: PluginInterfaceBuilder.h:chunk1, Duration: 22810ms, PromptTokens: 3272, CompletionTokens: 412, Cost: $0.00049
+2025-11-27 19:42:37,571 - Knowledge - INFO - done ingest for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/helpers/PluginInterfaceBuilder.h
+2025-11-27 19:42:39,160 - Knowledge - INFO - [WEBSOCKET] Sent: Type=progress_update, Size: 291, Duration: 0ms
+2025-11-27 19:42:39,171 - Knowledge - INFO - [WEBSOCKET] Sent: Type=unknown, Size: ?, Duration: 11ms
+2025-11-27 19:42:39,185 - Knowledge - INFO - Progress: 15.7% | Files: 20/127 | Rate: 0.75 files/sec | Queue: 0
+2025-11-27 19:42:42,407 - Knowledge - INFO - [LLM_CALL] Completed: tptimer.h:chunk1, Duration: 27244ms, PromptTokens: 2286, CompletionTokens: 486, Cost: $0.00042
+2025-11-27 19:42:42,408 - Knowledge - INFO - done ingest for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/helpers/tptimer.h
+2025-11-27 19:42:42,723 - Knowledge - INFO - [LLM_CALL] Completed: LEDControlImplementation.cpp:chunk1, Duration: 28247ms, PromptTokens: 7144, CompletionTokens: 443, Cost: $0.00089
+2025-11-27 19:42:42,723 - Knowledge - INFO - done ingest for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/LEDControl/LEDControlImplementation.cpp
+2025-11-27 19:42:43,085 - Knowledge - INFO - Processing batch of 10 files
+2025-11-27 19:42:43,085 - Knowledge - INFO - process ingested knowledge for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/LEDControl/Module.h
+2025-11-27 19:42:43,277 - Knowledge - INFO - process ingested knowledge for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/LEDControl/LEDControlImplementation.cpp
+2025-11-27 19:42:43,307 - Knowledge - INFO - process ingested knowledge for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/LEDControl/LEDControlImplementation.h
+2025-11-27 19:42:43,432 - Knowledge - INFO - process ingested knowledge for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/CMakeLists.txt
+2025-11-27 19:42:43,475 - Knowledge - INFO - process ingested knowledge for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/cmake/FindAC.cmake
+2025-11-27 19:42:43,509 - Knowledge - INFO - process ingested knowledge for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/cmake/FindBCM_HOST.cmake
+2025-11-27 19:42:43,536 - Knowledge - INFO - process ingested knowledge for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/cmake/FindSqlite.cmake
+2025-11-27 19:42:43,567 - Knowledge - INFO - process ingested knowledge for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/cmake/FindCurl.cmake
+2025-11-27 19:42:43,618 - Knowledge - INFO - process ingested knowledge for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/cmake/FindPlabels.cmake
+2025-11-27 19:42:43,655 - Knowledge - INFO - process ingested knowledge for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/cmake/FindNXCLIENT.cmake
+2025-11-27 19:42:45,450 - Knowledge - INFO - [WEBSOCKET] Sent: Type=progress_update, Size: 291, Duration: 0ms
+2025-11-27 19:42:45,452 - Knowledge - INFO - [WEBSOCKET] Sent: Type=unknown, Size: ?, Duration: 2ms
+2025-11-27 19:42:45,452 - Knowledge - INFO - Progress: 23.6% | Files: 30/127 | Rate: 0.91 files/sec | Queue: 0
+2025-11-27 19:42:48,151 - Knowledge - INFO - [LLM_CALL] Completed: LEDControl.cpp:chunk1, Duration: 32936ms, PromptTokens: 2918, CompletionTokens: 591, Cost: $0.00053
+2025-11-27 19:42:48,158 - Knowledge - INFO - done ingest for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/LEDControl/LEDControl.cpp
+2025-11-27 19:42:48,929 - Knowledge - INFO - [LLM_CALL] Completed: FrontPanelImplementation.h:chunk1, Duration: 33963ms, PromptTokens: 3142, CompletionTokens: 621, Cost: $0.00056
+2025-11-27 19:42:48,930 - Knowledge - INFO - done ingest for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/FrontPanel/FrontPanelImplementation.h
+2025-11-27 19:42:50,219 - Knowledge - INFO - [LLM_CALL] Completed: TlsEnabled.h:chunk1, Duration: 35029ms, PromptTokens: 4506, CompletionTokens: 644, Cost: $0.00071
+2025-11-27 19:42:50,220 - Knowledge - INFO - done ingest for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/helpers/WebSockets/Encryption/TlsEnabled.h
+2025-11-27 19:43:00,526 - Knowledge - INFO - [LLM_CALL] Completed: UtilsgetFileContent.h:chunk1, Duration: 45490ms, PromptTokens: 5216, CompletionTokens: 529, Cost: $0.00073
+2025-11-27 19:43:00,526 - Knowledge - INFO - done ingest for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/helpers/UtilsgetFileContent.h
+2025-11-27 19:43:00,534 - Knowledge - INFO - [LLM_CALL] Completed: VoiceControl.h:chunk1, Duration: 45189ms, PromptTokens: 2520, CompletionTokens: 920, Cost: $0.00062
+2025-11-27 19:43:00,542 - Knowledge - INFO - done ingest for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/VoiceControl/VoiceControl.h
+2025-11-27 19:43:01,163 - Knowledge - INFO - [LLM_CALL] Completed: RemoteControl.h:chunk1, Duration: 45641ms, PromptTokens: 3088, CompletionTokens: 935, Cost: $0.00068
+2025-11-27 19:43:01,165 - Knowledge - INFO - done ingest for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/RemoteControl/RemoteControl.h
+2025-11-27 19:43:01,239 - Knowledge - INFO - Processing batch of 10 files
+2025-11-27 19:43:01,243 - Knowledge - INFO - process ingested knowledge for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/Tests/L2Tests/tests/FrontPanel_L2Test.cpp
+2025-11-27 19:43:01,250 - Knowledge - INFO - process ingested knowledge for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/Tests/L2Tests/CMakeLists.txt
+2025-11-27 19:43:01,298 - Knowledge - INFO - process ingested knowledge for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/Tests/README.md
+2025-11-27 19:43:01,308 - Knowledge - INFO - process ingested knowledge for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/Tests/clang.cmake
+2025-11-27 19:43:01,321 - Knowledge - INFO - process ingested knowledge for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/Tests/gcc-with-coverage.cmake
+2025-11-27 19:43:01,367 - Knowledge - INFO - process ingested knowledge for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/Tests/L1Tests/tests/test_FrontPanel.cpp
+2025-11-27 19:43:01,449 - Knowledge - INFO - process ingested knowledge for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/Tests/L1Tests/tests/test_UtilsFile.cpp
+2025-11-27 19:43:01,461 - Knowledge - INFO - process ingested knowledge for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/Tests/L1Tests/tests/test_MotionDetection.cpp
+2025-11-27 19:43:01,463 - Knowledge - INFO - [LLM_CALL] Completed: UtilsSynchro.hpp:chunk1, Duration: 46400ms, PromptTokens: 2924, CompletionTokens: 469, Cost: $0.00048
+2025-11-27 19:43:01,463 - Knowledge - INFO - done ingest for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/helpers/UtilsSynchro.hpp
+2025-11-27 19:43:01,578 - Knowledge - INFO - process ingested knowledge for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/Tests/L1Tests/CMakeLists.txt
+2025-11-27 19:43:01,636 - Knowledge - INFO - [LLM_CALL] Completed: WSEndpoint.cpp:chunk1, Duration: 46628ms, PromptTokens: 5234, CompletionTokens: 967, Cost: $0.00091
+2025-11-27 19:43:01,637 - Knowledge - INFO - done ingest for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/helpers/WebSockets/WSEndpoint.cpp
+2025-11-27 19:43:01,677 - Knowledge - INFO - process ingested knowledge for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/VoiceControl/VoiceControl.h
+2025-11-27 19:43:02,651 - Knowledge - INFO - [WEBSOCKET] Sent: Type=progress_update, Size: 291, Duration: 0ms
+2025-11-27 19:43:02,652 - Knowledge - INFO - [WEBSOCKET] Sent: Type=unknown, Size: ?, Duration: 2ms
+2025-11-27 19:43:02,655 - Knowledge - INFO - Progress: 31.5% | Files: 40/127 | Rate: 0.80 files/sec | Queue: 0
+2025-11-27 19:43:05,800 - Knowledge - INFO - [LLM_CALL] Completed: VoiceControl.cpp:chunk1, Duration: 51453ms, PromptTokens: 13934, CompletionTokens: 1107, Cost: $0.00184
+2025-11-27 19:43:05,800 - Knowledge - INFO - done ingest for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/VoiceControl/VoiceControl.cpp
+2025-11-27 19:43:06,031 - Knowledge - INFO - Processing batch of 10 files
+2025-11-27 19:43:06,035 - Knowledge - INFO - process ingested knowledge for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/VoiceControl/Module.cpp
+2025-11-27 19:43:06,052 - Knowledge - INFO - process ingested knowledge for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/VoiceControl/CHANGELOG.md
+2025-11-27 19:43:06,093 - Knowledge - INFO - process ingested knowledge for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/VoiceControl/README.md
+2025-11-27 19:43:06,167 - Knowledge - INFO - process ingested knowledge for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/VoiceControl/VoiceControl.cpp
+2025-11-27 19:43:06,188 - Knowledge - INFO - process ingested knowledge for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/VoiceControl/CMakeLists.txt
+2025-11-27 19:43:06,241 - Knowledge - INFO - process ingested knowledge for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/VoiceControl/Module.h
+2025-11-27 19:43:06,278 - Knowledge - INFO - process ingested knowledge for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/CHANGELOG.md
+2025-11-27 19:43:06,293 - Knowledge - INFO - process ingested knowledge for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/MotionDetection/Module.cpp
+2025-11-27 19:43:06,302 - Knowledge - INFO - process ingested knowledge for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/MotionDetection/CHANGELOG.md
+2025-11-27 19:43:06,329 - Knowledge - INFO - process ingested knowledge for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/MotionDetection/README.md
+2025-11-27 19:43:07,353 - Knowledge - INFO - [WEBSOCKET] Sent: Type=progress_update, Size: 291, Duration: 0ms
+2025-11-27 19:43:07,355 - Knowledge - INFO - [WEBSOCKET] Sent: Type=unknown, Size: ?, Duration: 1ms
+2025-11-27 19:43:07,357 - Knowledge - INFO - Progress: 39.4% | Files: 50/127 | Rate: 0.91 files/sec | Queue: 0
+2025-11-27 19:43:11,837 - Knowledge - INFO - [LLM_CALL] Completed: cSettings.h:chunk1, Duration: 56567ms, PromptTokens: 3626, CompletionTokens: 456, Cost: $0.00054
+2025-11-27 19:43:11,837 - Knowledge - INFO - done ingest for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/helpers/cSettings.h
+2025-11-27 19:43:13,560 - Knowledge - INFO - [LLM_CALL] Completed: PingPongEnabled.h:chunk1, Duration: 59124ms, PromptTokens: 3076, CompletionTokens: 542, Cost: $0.00052
+2025-11-27 19:43:13,560 - Knowledge - INFO - done ingest for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/helpers/WebSockets/PingPong/PingPongEnabled.h
+2025-11-27 19:43:13,567 - Knowledge - INFO - [LLM_CALL] Completed: JsonRpcInterface.h:chunk1, Duration: 59429ms, PromptTokens: 4592, CompletionTokens: 853, Cost: $0.00080
+2025-11-27 19:43:13,570 - Knowledge - INFO - done ingest for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/helpers/WebSockets/CommunicationInterface/JsonRpcInterface.h
+2025-11-27 19:43:15,509 - Knowledge - INFO - [LLM_CALL] Completed: FrontPanelImplementation.cpp:chunk1, Duration: 60186ms, PromptTokens: 8124, CompletionTokens: 986, Cost: $0.00121
+2025-11-27 19:43:15,511 - Knowledge - INFO - done ingest for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/FrontPanel/FrontPanelImplementation.cpp
+2025-11-27 19:43:15,944 - Knowledge - INFO - [LLM_CALL] Completed: UtilsController.h:chunk1, Duration: 61868ms, PromptTokens: 4072, CompletionTokens: 690, Cost: $0.00068
+2025-11-27 19:43:15,947 - Knowledge - INFO - done ingest for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/helpers/UtilsController.h
+2025-11-27 19:43:16,760 - Knowledge - INFO - [LLM_CALL] Completed: MotionDetection.cpp:chunk1, Duration: 62487ms, PromptTokens: 8070, CompletionTokens: 1072, Cost: $0.00124
+2025-11-27 19:43:16,760 - Knowledge - INFO - done ingest for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/MotionDetection/MotionDetection.cpp
+2025-11-27 19:43:20,106 - Knowledge - INFO - [LLM_CALL] Completed: SingleClientServer.h:chunk1, Duration: 65922ms, PromptTokens: 2164, CompletionTokens: 343, Cost: $0.00035
+2025-11-27 19:43:20,106 - Knowledge - INFO - done ingest for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/helpers/WebSockets/Roles/SingleClientServer.h
+2025-11-27 19:43:20,560 - Knowledge - INFO - [LLM_CALL] Completed: RemoteControl.cpp:chunk1, Duration: 65907ms, PromptTokens: 16386, CompletionTokens: 942, Cost: $0.00202
+2025-11-27 19:43:20,564 - Knowledge - INFO - done ingest for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/RemoteControl/RemoteControl.cpp
+2025-11-27 19:43:20,896 - Knowledge - INFO - Processing batch of 10 files
+2025-11-27 19:43:20,896 - Knowledge - INFO - process ingested knowledge for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/RemoteControl/RemoteControl.cpp
+2025-11-27 19:43:20,904 - Knowledge - INFO - process ingested knowledge for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/RemoteControl/Module.cpp
+2025-11-27 19:43:20,933 - Knowledge - INFO - process ingested knowledge for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/RemoteControl/CHANGELOG.md
+2025-11-27 19:43:20,966 - Knowledge - INFO - process ingested knowledge for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/RemoteControl/README.md
+2025-11-27 19:43:20,975 - Knowledge - INFO - process ingested knowledge for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/RemoteControl/test/remoteControlTestClient.cpp
+2025-11-27 19:43:21,003 - Knowledge - INFO - Processing batch of 12 files
+2025-11-27 19:43:21,004 - Knowledge - INFO - process ingested knowledge for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/helpers/WebSockets/CommunicationInterface/JsonRpcInterface.h
+2025-11-27 19:43:21,015 - Knowledge - INFO - process ingested knowledge for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/RemoteControl/test/CMakeLists.txt
+2025-11-27 19:43:21,044 - Knowledge - INFO - process ingested knowledge for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/helpers/WebSockets/Roles/SingleClientServer.h
+2025-11-27 19:43:21,045 - Knowledge - INFO - process ingested knowledge for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/RemoteControl/test/Module.h
+2025-11-27 19:43:21,091 - Knowledge - INFO - process ingested knowledge for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/helpers/WebSockets/Roles/Client.h
+2025-11-27 19:43:21,094 - Knowledge - INFO - process ingested knowledge for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/RemoteControl/CMakeLists.txt
+2025-11-27 19:43:21,115 - Knowledge - INFO - process ingested knowledge for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/helpers/WebSockets/JsonRpc/Notification.h
+2025-11-27 19:43:21,115 - Knowledge - INFO - process ingested knowledge for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/RemoteControl/RemoteControl.h
+2025-11-27 19:43:21,194 - Knowledge - INFO - process ingested knowledge for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/RemoteControl/Module.h
+2025-11-27 19:43:21,200 - Knowledge - INFO - process ingested knowledge for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/helpers/WebSockets/JsonRpc/Notification.cpp
+2025-11-27 19:43:21,228 - Knowledge - INFO - process ingested knowledge for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/helpers/WebSockets/JsonRpc/Response.h
+2025-11-27 19:43:21,249 - Knowledge - INFO - process ingested knowledge for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/helpers/WebSockets/JsonRpc/Request.cpp
+2025-11-27 19:43:21,257 - Knowledge - INFO - process ingested knowledge for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/helpers/WebSockets/JsonRpc/Request.h
+2025-11-27 19:43:21,271 - Knowledge - INFO - process ingested knowledge for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/helpers/WebSockets/JsonRpc/Response.cpp
+2025-11-27 19:43:21,299 - Knowledge - INFO - process ingested knowledge for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/helpers/WebSockets/Encryption/TlsEnabled.h
+2025-11-27 19:43:21,369 - Knowledge - INFO - process ingested knowledge for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/helpers/WebSockets/Encryption/NoEncryption.h
+2025-11-27 19:43:21,384 - Knowledge - INFO - process ingested knowledge for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/Tests/L2Tests/tests/LedControl_L2Test.cpp
+2025-11-27 19:43:21,930 - Knowledge - INFO - [LLM_CALL] Completed: UtilsJsonRpc.h:chunk1, Duration: 67716ms, PromptTokens: 3918, CompletionTokens: 349, Cost: $0.00053
+2025-11-27 19:43:21,933 - Knowledge - INFO - done ingest for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/helpers/UtilsJsonRpc.h
+2025-11-27 19:43:22,693 - Knowledge - INFO - [WEBSOCKET] Sent: Type=progress_update, Size: 291, Duration: 0ms
+2025-11-27 19:43:22,696 - Knowledge - INFO - [WEBSOCKET] Sent: Type=unknown, Size: ?, Duration: 3ms
+2025-11-27 19:43:22,696 - Knowledge - INFO - Progress: 56.7% | Files: 72/127 | Rate: 1.03 files/sec | Queue: 0
+2025-11-27 19:43:23,324 - Knowledge - INFO - [LLM_CALL] Completed: FrontPanel.cpp:chunk1, Duration: 67858ms, PromptTokens: 2594, CompletionTokens: 450, Cost: $0.00044
+2025-11-27 19:43:23,324 - Knowledge - INFO - done ingest for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/FrontPanel/FrontPanel.cpp
+2025-11-27 19:43:24,142 - Knowledge - INFO - Processing batch of 9 files
+2025-11-27 19:43:24,142 - Knowledge - INFO - process ingested knowledge for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/FrontPanel/FrontPanelImplementation.h
+2025-11-27 19:43:24,183 - Knowledge - INFO - process ingested knowledge for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/FrontPanel/Module.cpp
+2025-11-27 19:43:24,217 - Knowledge - INFO - process ingested knowledge for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/FrontPanel/CHANGELOG.md
+2025-11-27 19:43:24,244 - Knowledge - INFO - process ingested knowledge for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/FrontPanel/FrontPanelImplementation.cpp
+2025-11-27 19:43:24,285 - Knowledge - INFO - process ingested knowledge for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/FrontPanel/CMakeLists.txt
+2025-11-27 19:43:24,303 - Knowledge - INFO - process ingested knowledge for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/FrontPanel/FrontPanel.h
+2025-11-27 19:43:24,324 - Knowledge - INFO - process ingested knowledge for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/FrontPanel/FrontPanel.cpp
+2025-11-27 19:43:24,389 - Knowledge - INFO - process ingested knowledge for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/FrontPanel/Module.h
+2025-11-27 19:43:24,400 - Knowledge - INFO - process ingested knowledge for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/CONTRIBUTING.md
+2025-11-27 19:43:24,729 - Knowledge - INFO - [LLM_CALL] Completed: UtilsString.h:chunk1, Duration: 70572ms, PromptTokens: 4438, CompletionTokens: 760, Cost: $0.00075
+2025-11-27 19:43:24,734 - Knowledge - INFO - done ingest for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/helpers/UtilsString.h
+2025-11-27 19:43:25,179 - Knowledge - INFO - [LLM_CALL] Completed: MotionDetection.h:chunk1, Duration: 70784ms, PromptTokens: 2552, CompletionTokens: 546, Cost: $0.00047
+2025-11-27 19:43:25,180 - Knowledge - INFO - done ingest for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/MotionDetection/MotionDetection.h
+2025-11-27 19:43:26,751 - Knowledge - INFO - Processing batch of 10 files
+2025-11-27 19:43:26,789 - Knowledge - INFO - process ingested knowledge for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/MotionDetection/MotionDetection.cpp
+2025-11-27 19:43:27,238 - Knowledge - INFO - [LLM_CALL] Completed: frontpanel.cpp:chunk1, Duration: 72980ms, PromptTokens: 9830, CompletionTokens: 1065, Cost: $0.00141
+2025-11-27 19:43:27,239 - Knowledge - INFO - done ingest for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/helpers/frontpanel.cpp
+2025-11-27 19:43:27,366 - Knowledge - INFO - process ingested knowledge for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/MotionDetection/CMakeLists.txt
+2025-11-27 19:43:27,458 - Knowledge - INFO - process ingested knowledge for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/MotionDetection/Module.h
+2025-11-27 19:43:27,476 - Knowledge - INFO - [LLM_CALL] Completed: UtilsInputValidator.h:chunk1, Duration: 73043ms, PromptTokens: 4900, CompletionTokens: 492, Cost: $0.00069
+2025-11-27 19:43:27,480 - Knowledge - INFO - done ingest for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/helpers/UtilsInputValidator.h
+2025-11-27 19:43:27,583 - Knowledge - INFO - process ingested knowledge for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/MotionDetection/MotionDetection.h
+2025-11-27 19:43:27,704 - Knowledge - INFO - process ingested knowledge for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/README.md
+2025-11-27 19:43:27,843 - Knowledge - INFO - process ingested knowledge for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/LEDControl/Module.cpp
+2025-11-27 19:43:27,993 - Knowledge - INFO - process ingested knowledge for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/LEDControl/LEDControl.h
+2025-11-27 19:43:28,083 - Knowledge - INFO - [LLM_CALL] Completed: cov_build.sh:chunk1, Duration: 74011ms, PromptTokens: 2528, CompletionTokens: 614, Cost: $0.00050
+2025-11-27 19:43:28,084 - Knowledge - INFO - done ingest for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/cov_build.sh
+2025-11-27 19:43:28,100 - Knowledge - INFO - process ingested knowledge for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/LEDControl/CHANGELOG.md
+2025-11-27 19:43:28,250 - Knowledge - INFO - process ingested knowledge for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/LEDControl/LEDControl.cpp
+2025-11-27 19:43:28,615 - Knowledge - INFO - process ingested knowledge for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/LEDControl/CMakeLists.txt
+2025-11-27 19:43:29,663 - Knowledge - INFO - Processing batch of 12 files
+2025-11-27 19:43:29,664 - Knowledge - INFO - process ingested knowledge for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/helpers/UtilsCStr.h
+2025-11-27 19:43:29,809 - Knowledge - INFO - Processing batch of 12 files
+2025-11-27 19:43:29,814 - Knowledge - INFO - process ingested knowledge for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/helpers/UtilsController.h
+2025-11-27 19:43:29,971 - Knowledge - INFO - process ingested knowledge for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/helpers/UtilsBIT.h
+2025-11-27 19:43:30,015 - Knowledge - INFO - process ingested knowledge for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/helpers/UtilsisValidInt.h
+2025-11-27 19:43:30,151 - Knowledge - INFO - [LLM_CALL] Completed: frontpanel.h:chunk1, Duration: 75525ms, PromptTokens: 2432, CompletionTokens: 812, Cost: $0.00057
+2025-11-27 19:43:30,151 - Knowledge - INFO - done ingest for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/helpers/frontpanel.h
+2025-11-27 19:43:30,165 - Knowledge - INFO - process ingested knowledge for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/helpers/UtilsProcess.h
+2025-11-27 19:43:30,205 - Knowledge - INFO - process ingested knowledge for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/helpers/UtilsJsonRpc.h
+2025-11-27 19:43:30,358 - Knowledge - INFO - process ingested knowledge for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/helpers/UtilsgetRFCConfig.h
+2025-11-27 19:43:30,514 - Knowledge - INFO - process ingested knowledge for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/helpers/UtilsInputValidator.h
+2025-11-27 19:43:30,538 - Knowledge - INFO - process ingested knowledge for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/helpers/UtilsThreadRAII.h
+2025-11-27 19:43:30,588 - Knowledge - INFO - process ingested knowledge for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/helpers/PowerManagerInterface.h
+2025-11-27 19:43:30,609 - Knowledge - INFO - process ingested knowledge for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/helpers/frontpanel.cpp
+2025-11-27 19:43:30,846 - Knowledge - INFO - process ingested knowledge for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/helpers/UtilsTelemetry.h
+2025-11-27 19:43:30,884 - Knowledge - INFO - process ingested knowledge for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/helpers/PluginInterfaceBuilder.h
+2025-11-27 19:43:30,890 - Knowledge - INFO - process ingested knowledge for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/helpers/UtilsLogging.h
+2025-11-27 19:43:31,006 - Knowledge - INFO - [LLM_CALL] Completed: UtilsSynchroIarm.hpp:chunk1, Duration: 76533ms, PromptTokens: 2542, CompletionTokens: 388, Cost: $0.00041
+2025-11-27 19:43:31,006 - Knowledge - INFO - done ingest for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/helpers/UtilsSynchroIarm.hpp
+2025-11-27 19:43:31,010 - Knowledge - INFO - process ingested knowledge for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/helpers/UtilsgetFileContent.h
+2025-11-27 19:43:31,011 - Knowledge - INFO - process ingested knowledge for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/helpers/UtilssyncPersistFile.h
+2025-11-27 19:43:31,012 - Knowledge - INFO - process ingested knowledge for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/helpers/WebSockets/PingPong/PingPongEnabled.h
+2025-11-27 19:43:31,013 - Knowledge - INFO - process ingested knowledge for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/helpers/UtilsSearchRDKProfile.h
+2025-11-27 19:43:31,015 - Knowledge - INFO - process ingested knowledge for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/helpers/WebSockets/PingPong/PingPongDisabled.h
+2025-11-27 19:43:31,016 - Knowledge - INFO - process ingested knowledge for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/helpers/WebSockets/WSEndpoint.h
+2025-11-27 19:43:31,017 - Knowledge - INFO - process ingested knowledge for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/helpers/WebSockets/WSEndpoint.cpp
+2025-11-27 19:43:31,042 - Knowledge - INFO - [WEBSOCKET] Sent: Type=progress_update, Size: 272, Duration: 0ms
+2025-11-27 19:43:31,043 - Knowledge - INFO - [WEBSOCKET] Sent: Type=unknown, Size: ?, Duration: 1ms
+2025-11-27 19:43:31,043 - Knowledge - INFO - Progress: 94.5% | Files: 120/127 | Rate: 1.53 files/sec | Queue: 0
+2025-11-27 19:43:31,044 - Knowledge - INFO - process ingested knowledge for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/helpers/WebSockets/ConnectionInitializationResult.h
+2025-11-27 19:43:31,046 - Knowledge - INFO - process ingested knowledge for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/helpers/WebSockets/CommunicationInterface/CommandInterface.h
+2025-11-27 19:43:31,056 - Knowledge - INFO - process ingested knowledge for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/helpers/WebSockets/CommunicationInterface/BinaryInterface.h
+2025-11-27 19:43:31,139 - Knowledge - INFO - Processing batch of 12 files
+2025-11-27 19:43:31,140 - Knowledge - INFO - process ingested knowledge for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/cov_build.sh
+2025-11-27 19:43:31,165 - Knowledge - INFO - process ingested knowledge for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/helpers/UtilsLOG_MILESTONE.h
+2025-11-27 19:43:31,174 - Knowledge - INFO - process ingested knowledge for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/helpers/UtilsString.h
+2025-11-27 19:43:31,175 - Knowledge - INFO - process ingested knowledge for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/helpers/UtilsUnused.h
+2025-11-27 19:43:31,176 - Knowledge - INFO - process ingested knowledge for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/helpers/UtilsFile.h
+2025-11-27 19:43:31,177 - Knowledge - INFO - process ingested knowledge for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/helpers/UtilsSynchroIarm.hpp
+2025-11-27 19:43:31,178 - Knowledge - INFO - process ingested knowledge for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/helpers/UtilsfileExists.h
+2025-11-27 19:43:31,179 - Knowledge - INFO - process ingested knowledge for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/helpers/frontpanel.h
+2025-11-27 19:43:31,197 - Knowledge - INFO - process ingested knowledge for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/helpers/UtilsIarm.h
+2025-11-27 19:43:31,198 - Knowledge - INFO - process ingested knowledge for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/helpers/UtilsSynchro.hpp
+2025-11-27 19:43:31,236 - Knowledge - INFO - process ingested knowledge for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/helpers/tptimer.h
+2025-11-27 19:43:31,238 - Knowledge - INFO - process ingested knowledge for /home/kathan/Kathan/Kavia_AI/New_Clone/graphnode-backend-api/data/b2c/12517/b74474e/entservices-peripherals-12517/helpers/cSettings.h
+2025-11-27 19:43:31,443 - Knowledge - INFO - Knowledge creation complete
+2025-11-27 19:43:31,444 - Knowledge - INFO - ==================================================
+2025-11-27 19:43:31,444 - Knowledge - INFO - KNOWLEDGE GRAPH GENERATION PERFORMANCE SUMMARY
+2025-11-27 19:43:31,444 - Knowledge - INFO - ==================================================
+2025-11-27 19:43:31,445 - Knowledge - INFO - Total processing time: 78.82 seconds (1.31 minutes)
+2025-11-27 19:43:31,445 - Knowledge - INFO - Files processed: 0
+2025-11-27 19:43:31,445 - Knowledge - INFO - Processing rate: 0.00 files/second
+2025-11-27 19:43:31,445 - Knowledge - INFO - 
+[TIME_BREAKDOWN]
+2025-11-27 19:43:31,445 - Knowledge - INFO - File Reading: 0.00s (0.0%)
+2025-11-27 19:43:31,445 - Knowledge - INFO - LLM Processing: 1643.48s (2085.1%)
+2025-11-27 19:43:31,446 - Knowledge - INFO - MongoDB Operations: 0.00s (0.0%)
+2025-11-27 19:43:31,446 - Knowledge - INFO - Redis Operations: 0.00s (0.0%)
+2025-11-27 19:43:31,446 - Knowledge - INFO - WebSocket Communication: 0.03s (0.0%)
+2025-11-27 19:43:31,446 - Knowledge - INFO - 
+[LLM_STATS]
+2025-11-27 19:43:31,446 - Knowledge - INFO - Total LLM calls: 32
+2025-11-27 19:43:31,446 - Knowledge - INFO - Average LLM response time: 51359ms
+2025-11-27 19:43:31,447 - Knowledge - INFO - Average prompt tokens: 4778.1
+2025-11-27 19:43:31,447 - Knowledge - INFO - Average completion tokens: 622.0
+2025-11-27 19:43:31,447 - Knowledge - INFO - Total prompt tokens: 152898
+2025-11-27 19:43:31,447 - Knowledge - INFO - Total completion tokens: 19903
+2025-11-27 19:43:31,447 - Knowledge - INFO - Total LLM cost: $0.0233
+2025-11-27 19:43:31,447 - Knowledge - INFO - 
+[DATABASE_STATS]
+2025-11-27 19:43:31,448 - Knowledge - INFO - MongoDB operations: 0
+2025-11-27 19:43:31,448 - Knowledge - INFO - Redis operations: 0
+2025-11-27 19:43:31,448 - Knowledge - INFO - 
+[COMMUNICATION_STATS]
+2025-11-27 19:43:31,448 - Knowledge - INFO - WebSocket messages sent: 14
+2025-11-27 19:43:31,448 - Knowledge - INFO - Average message size: 144.1 bytes
+2025-11-27 19:43:31,448 - Knowledge - INFO - 
+[WORKER_STATS]
+2025-11-27 19:43:31,449 - Knowledge - INFO - 
+[FILE_TYPE_STATS]
+2025-11-27 19:43:31,449 - Knowledge - INFO - 
+[SLOWEST_FILES]
+2025-11-27 19:43:31,449 - Knowledge - INFO - ==================================================
+2025-11-27 19:43:31,449 - Knowledge - INFO - ==================================================
+2025-11-27 19:43:31,449 - Knowledge - INFO - KNOWLEDGE GRAPH GENERATION PERFORMANCE SUMMARY
+2025-11-27 19:43:31,449 - Knowledge - INFO - ==================================================
+2025-11-27 19:43:31,450 - Knowledge - INFO - Total processing time: 78.83 seconds (1.31 minutes)
+2025-11-27 19:43:31,450 - Knowledge - INFO - Files processed: 127 of 127
+2025-11-27 19:43:31,450 - Knowledge - INFO - Processing rate: 1.61 files/second
+2025-11-27 19:43:31,450 - Knowledge - INFO - WebSocket messages sent: 7
+2025-11-27 19:43:31,450 - Knowledge - INFO - MongoDB operations: 127
+2025-11-27 19:43:31,450 - Knowledge - INFO - Average MongoDB ops per file: 1.00
+2025-11-27 19:43:31,450 - Knowledge - INFO - LLM costs: $0.0233
+2025-11-27 19:43:31,451 - Knowledge - INFO - Prompt tokens: 152898
+2025-11-27 19:43:31,451 - Knowledge - INFO - Completion tokens: 19903
+2025-11-27 19:43:31,451 - Knowledge - INFO - Updating org costs, total cost: 0.023251
+2025-11-27 19:43:37,636 - Knowledge - INFO - [WEBSOCKET] Sent: Type=progress_update, Size: 269, Duration: 0ms
+2025-11-27 19:43:37,637 - Knowledge - INFO - Saving knowledge to Redis...
+2025-11-27 19:43:37,662 - Knowledge - INFO - Knowledge saved to Redis successfully
